@@ -32,6 +32,13 @@ export const PROJECTS = [
     g: 'radial-gradient(120% 120% at 85% 10%, #fef3c7 0%, #e7c9a0 30%, #8a5a3c 64%, #1f130c 100%)',
   },
   {
+    key: 'dose', name: 'Dose Coffee', url: 'https://dose-demo-v1.vercel.app/', domain: 'dose-demo-v1.vercel.app',
+    type: 'Café website · demo', place: 'Hyderabad', logo: null, shot: 'shots/dose.jpg', full: 'shots/dose-full.jpg', dur: 6,
+    desc: 'A demo website for a speciality coffee café in Banjara Hills, with a filterable menu, a gallery of the space and a warm, minimal look.',
+    tags: ['Demo', 'Café', 'Menu & gallery'],
+    g: 'radial-gradient(120% 120% at 85% 10%, #f5e6d3 0%, #c8a27a 30%, #5b3a24 64%, #150d08 100%)',
+  },
+  {
     key: 'savy', name: 'Savy GreenTech', url: 'https://savygreentech.com/', domain: 'savygreentech.com',
     type: 'Corporate website', place: 'India', logo: 'logos/savy.png', shot: 'shots/savy.jpg', full: 'shots/savy-full.jpg', dur: 6,
     desc: 'A corporate site for an electric-vehicle maker that has built golf carts, e-rickshaws and campus EVs since 2014.',

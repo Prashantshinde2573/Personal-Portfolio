@@ -579,5 +579,5 @@ button,input,textarea{font:inherit;color:inherit}
 .hero__p{max-width:640px}
 
 /* ================= work grid: odd count, keep equal cards ================= */
-@media (min-width:981px){.bento > :last-child:nth-child(3n+1){grid-column:2}}
+@media (min-width:981px){.bento{grid-template-columns:repeat(6,minmax(0,1fr))}.bento > *{grid-column:span 2}.bento > :last-child:nth-child(3n+1){grid-column:3 / span 2}.bento > :nth-last-child(2):nth-child(3n+1){grid-column:2 / span 2}}
 @media (min-width:601px) and (max-width:980px){.bento > :last-child:nth-child(2n+1){grid-column:1 / -1;width:calc(50% - 8px);justify-self:center}}
