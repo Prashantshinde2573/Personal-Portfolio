@@ -25,6 +25,13 @@ export const PROJECTS = [
     g: 'radial-gradient(120% 120% at 85% 10%, #bbf7d0 0%, #34d399 30%, #065f46 64%, #03140e 100%)',
   },
   {
+    key: 'afterlight', name: 'Afterlight Stories', url: 'https://afterlight-stroies.vercel.app/', domain: 'afterlight-stroies.vercel.app',
+    type: 'Photography website', place: 'Kolhapur', isNew: true, logo: 'logos/afterlight.png', shot: 'shots/afterlight.jpg', full: 'shots/afterlight-full.jpg', dur: 6,
+    desc: 'A portfolio site for Afterlight Stories, a wedding photography and cinematography studio in Kolhapur, with a cinematic hero, story-led sections and a filterable photo gallery.',
+    tags: ['Portfolio', 'Photo gallery', 'Motion'],
+    g: 'radial-gradient(120% 120% at 85% 10%, #fef3c7 0%, #e7c9a0 30%, #8a5a3c 64%, #1f130c 100%)',
+  },
+  {
     key: 'savy', name: 'Savy GreenTech', url: 'https://savygreentech.com/', domain: 'savygreentech.com',
     type: 'Corporate website', place: 'India', logo: 'logos/savy.png', shot: 'shots/savy.jpg', full: 'shots/savy-full.jpg', dur: 6,
     desc: 'A corporate site for an electric-vehicle maker that has built golf carts, e-rickshaws and campus EVs since 2014.',

@@ -577,3 +577,7 @@ button,input,textarea{font:inherit;color:inherit}
 @media(min-width:900px){.hero__l1,.hero__l2{white-space:nowrap}}
 .nav a{white-space:nowrap}
 .hero__p{max-width:640px}
+
+/* ================= work grid: odd count, keep equal cards ================= */
+@media (min-width:981px){.bento > :last-child:nth-child(3n+1){grid-column:2}}
+@media (min-width:601px) and (max-width:980px){.bento > :last-child:nth-child(2n+1){grid-column:1 / -1;width:calc(50% - 8px);justify-self:center}}
