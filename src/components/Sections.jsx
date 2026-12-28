@@ -221,13 +221,29 @@ function ProjectTile({ p, i }) {
       <div className="tile__meta">
         <div className="tile__txt">
           <h3>{p.name}{p.isNew && <em>New</em>}</h3>
-          <span>{p.type} · {p.place}</span>
+          <span>{p.type} · <span className="tile__place">{p.country && <Flag c={p.country} />}{p.place}</span></span>
         </div>
         <span className="tile__go"><Arrow size={15} /></span>
       </div>
     </motion.a>
   )
 }
+
+/* ---------------- small country flags ---------------- */
+function Flag({ c }) {
+  const common = { width: 18, height: 12, className: 'flag', role: 'img' }
+  if (c === 'in') return (
+    <svg {...common} viewBox="0 0 18 12" aria-label="India flag"><rect width="18" height="4" fill="#FF9933"/><rect y="4" width="18" height="4" fill="#fff"/><rect y="8" width="18" height="4" fill="#138808"/><circle cx="9" cy="6" r="1.5" fill="none" stroke="#000080" strokeWidth=".5"/></svg>
+  )
+  if (c === 'gb') return (
+    <svg {...common} viewBox="0 0 60 40" preserveAspectRatio="none" aria-label="United Kingdom flag"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" strokeWidth="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" strokeWidth="3"/><path d="M30 0v40M0 20h60" stroke="#fff" strokeWidth="12"/><path d="M30 0v40M0 20h60" stroke="#C8102E" strokeWidth="7"/></svg>
+  )
+  if (c === 'us') return (
+    <svg {...common} viewBox="0 0 19 10" preserveAspectRatio="none" aria-label="United States flag"><rect width="19" height="10" fill="#B22234"/>{[1,3,5,7,9].map((y) => <rect key={y} y={y * 10 / 13} width="19" height={10 / 13} fill="#fff"/>)}<rect y={11 * 10 / 13} width="19" height={10 / 13} fill="#fff"/><rect width="7.6" height={70 / 13} fill="#3C3B6E"/></svg>
+  )
+  return null
+}
+
 export function Work() {
   return (
     <section className="work-dark dark" id="work">

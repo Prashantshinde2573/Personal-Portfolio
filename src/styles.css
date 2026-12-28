@@ -581,3 +581,7 @@ button,input,textarea{font:inherit;color:inherit}
 /* ================= work grid: odd count, keep equal cards ================= */
 @media (min-width:981px){.bento{grid-template-columns:repeat(6,minmax(0,1fr))}.bento > *{grid-column:span 2}.bento > :last-child:nth-child(3n+1){grid-column:3 / span 2}.bento > :nth-last-child(2):nth-child(3n+1){grid-column:2 / span 2}}
 @media (min-width:601px) and (max-width:980px){.bento > :last-child:nth-child(2n+1){grid-column:1 / -1;width:calc(50% - 8px);justify-self:center}}
+
+/* ================= country flags on project cards ================= */
+.tile__txt .tile__place{display:inline-flex;align-items:center;gap:6px;margin-top:0;vertical-align:-2px;font-size:inherit;color:inherit;overflow:visible}
+.flag{flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.18);display:block}
